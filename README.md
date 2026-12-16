@@ -1,54 +1,39 @@
-## 👋 Hi, I'm Jacob!
+### Hi, I'm Jakub
 
-I'm a Full-Stack Software Engineer focused on building and shipping reliable Laravel and Vue.js applications, APIs and production systems. Alongside commercial work, I build open-source developer tooling and AI-powered products while expanding my Python and computer science skills through CS50.
+I'm a full-stack developer in Wrocław. I build Laravel and Vue applications for clients and maintain a few open-source Laravel packages. In my spare time I'm learning Python and machine learning.
 
-## 💻 My tech stack
+[lipinskijakub.pl](https://lipinskijakub.pl) · [LinkedIn](https://www.linkedin.com/in/jakub-lipinski/)
 
-### Backend
+#### Open source
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-4B32C3?style=for-the-badge&logo=livewire&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-16A34A?style=for-the-badge&logo=laravel&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://oxidize.lipinskijakub.pl"><img src="assets/oxidize.jpg" alt="Oxidize for Laravel website"></a>
+      <p><strong>Oxidize for Laravel</strong><br>
+      Runs a Laravel PHP app and a Laravel Rust app on one domain with shared sessions, auth, queues and cache, so slow routes can move to Rust one at a time. Featured on Laravel Daily.</p>
+      <p><a href="https://oxidize.lipinskijakub.pl">Website</a> · <a href="https://github.com/jakub-lipinski/oxidize-for-laravel">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://lens.lipinskijakub.pl"><img src="assets/lens.jpg" alt="Lens for Laravel website"></a>
+      <p><strong>Lens for Laravel</strong><br>
+      A WCAG accessibility auditor that traces each issue to the line in your templates, runs in CI and can suggest fixes with cloud or local AI models. Over 12,000 installs on Packagist.</p>
+      <p><a href="https://lens.lipinskijakub.pl">Website</a> · <a href="https://github.com/webcrafts-studio/lens-for-laravel">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-### Frontend
+[**Consent for Laravel**](https://consent.lipinskijakub.pl) is cookie consent for Laravel with Google Consent Mode v2, Livewire support and scripts that load only after the visitor agrees. ([code](https://github.com/jakub-lipinski/consent-for-laravel))
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9370DB?style=for-the-badge&logo=inertia&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+#### Apps
 
-### AI
+[**Mediary**](https://mediary.lipinskijakub.pl) keeps personal health records. It reads uploaded medical documents, and you can ask an AI chat about them and hear the answers through ElevenLabs. Built with Laravel, Vue and Inertia. ([code](https://github.com/jakub-lipinski/mediary))
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+[**CatchParty**](https://zawody.lipinskijakub.pl/wyniki) runs dog-frisbee competitions: registration, categories, live results and rankings for hundreds of competitors.
 
-### CMS / E-commerce
+#### What I work with
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![PrestaShop](https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white)
-
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-## 🚀 Featured Projects
-
-- **Lens for Laravel** - Open-source WCAG accessibility auditor for Laravel with source mapping, CI quality gates and AI-assisted fixes using cloud or locally hosted models. **5,500+ Packagist installs.**  
-  🔗 https://lens.lipinskijakub.pl/
-
-- **Mediary** - AI-assisted health data platform built with Laravel, Vue.js and Inertia, featuring document processing, AI specialist chat and ElevenLabs voice responses.  
-  🔗 https://mediary.lipinskijakub.pl/
-
-- **CatchParty!** - Production competition platform handling registration, event categories, live results and rankings for hundreds of competitors.  
-  🔗 https://zawody.lipinskijakub.pl/wyniki
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
+  <img src="assets/stack-light.png" alt="Backend: PHP, Laravel, Livewire, Filament, Rust. Frontend: Vue, Inertia, Tailwind CSS, Vite, Sass. Data and deployment: MySQL, Redis, Docker, GitHub Actions, Linux. AI: Python, OpenAI, Anthropic, ElevenLabs, Ollama. CMS and e-commerce: WordPress, PrestaShop.">
+</picture>
