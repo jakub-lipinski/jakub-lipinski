@@ -4,51 +4,21 @@ I'm a full-stack developer in Wrocław. I build Laravel and Vue applications for
 
 #### Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/oxidize-dark.jpg">
-<img src="assets/oxidize-light.jpg" alt="Oxidize for Laravel website">
-</picture>
-<p><strong><a href="https://oxidize.lipinskijakub.pl">Oxidize for Laravel</a></strong><br>
-Runs a Laravel PHP app and a Laravel Rust app on one domain with shared sessions, auth and queues, so you can move slow routes to Rust one at a time.<br>
-<a href="https://oxidize.lipinskijakub.pl">Website</a> · <a href="https://github.com/jakub-lipinski/oxidize-for-laravel">Code</a> · <a href="https://www.youtube.com/watch?v=M9oJVDYPWeI">Laravel Daily video</a></p>
-</td>
-<td width="50%" valign="top">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/lens-dark.jpg">
-<img src="assets/lens-light.jpg" alt="Lens for Laravel website">
-</picture>
-<p><strong><a href="https://lens.lipinskijakub.pl">Lens for Laravel</a></strong><br>
-Finds WCAG accessibility issues, points each one to the line in your templates and can suggest fixes with AI. Over 12,000 installs.<br>
-<a href="https://lens.lipinskijakub.pl">Website</a> · <a href="https://github.com/webcrafts-studio/lens-for-laravel">Code</a> · <a href="https://laravel-news.com/lens-for-laravel-brings-wcag-auditing-to-your-local-dev-workflow">Laravel News article</a></p>
-</td>
-</tr>
-</table>
+<img src="assets/icons/oxidize.svg" width="20" height="20" align="absmiddle" alt=""> **Oxidize for Laravel**\
+Runs a Laravel PHP app and a Laravel Rust app on one domain with shared sessions, auth and queues, so you can move slow routes to Rust one at a time.\
+[Website](https://oxidize.lipinskijakub.pl) · [Code](https://github.com/jakub-lipinski/oxidize-for-laravel) · [Laravel Daily video](https://www.youtube.com/watch?v=M9oJVDYPWeI)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/catchparty-dark.jpg">
-<img src="assets/catchparty-light.jpg" alt="CatchParty website">
-</picture>
-<p><strong><a href="https://zawody.lipinskijakub.pl/wyniki">CatchParty</a></strong><br>
-Runs dog-frisbee competitions for hundreds of competitors, from registration to live results and rankings.<br>
-<a href="https://zawody.lipinskijakub.pl/wyniki">Live results</a></p>
-</td>
-<td width="50%" valign="top">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/mediary-dark.jpg">
-<img src="assets/mediary-light.jpg" alt="Mediary website">
-</picture>
-<p><strong><a href="https://mediary.lipinskijakub.pl">Mediary</a></strong><br>
-Keeps health records in one place, reads uploaded medical documents and answers questions about them with AI.<br>
-<a href="https://mediary.lipinskijakub.pl">Website</a> · <a href="https://github.com/jakub-lipinski/mediary">Code</a></p>
-</td>
-</tr>
-</table>
+<img src="assets/icons/lens.svg" width="20" height="20" align="absmiddle" alt=""> **Lens for Laravel**\
+Finds WCAG accessibility issues, points each one to the line in your templates and can suggest fixes with AI. Over 12,000 installs.\
+[Website](https://lens.lipinskijakub.pl) · [Code](https://github.com/webcrafts-studio/lens-for-laravel) · [Laravel News article](https://laravel-news.com/lens-for-laravel-brings-wcag-auditing-to-your-local-dev-workflow)
+
+<img src="assets/icons/catchparty.svg" width="20" height="20" align="absmiddle" alt=""> **CatchParty**\
+Runs dog-frisbee competitions for hundreds of competitors, from registration to live results and rankings.\
+[Live results](https://zawody.lipinskijakub.pl/wyniki)
+
+<img src="assets/icons/mediary.svg" width="20" height="20" align="absmiddle" alt=""> **Mediary**\
+Keeps health records in one place, reads uploaded medical documents and answers questions about them with AI.\
+[Website](https://mediary.lipinskijakub.pl) · [Code](https://github.com/jakub-lipinski/mediary)
 
 #### What I work with
 
